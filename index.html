@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hôtel Eden 24 Novembre | Luxe & Confort à Kinshasa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            light: '#D4AF37',
+                            DEFAULT: '#C5A028',
+                            dark: '#A67C00',
+                        },
+                        dark: '#0A0A0A',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .nav-blur {
+            backdrop-filter: blur(10px);
+            background-color: rgba(10, 10, 10, 0.8);
+        }
+        .card-zoom:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="bg-white text-dark font-sans overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-300 py-4 px-6 md:px-12 flex justify-between items-center nav-blur border-b border-white/10" id="navbar">
+        <div class="flex items-center gap-2">
+            <div class="w-10 h-10 border-2 border-gold flex items-center justify-center font-serif text-gold font-bold text-xl">E</div>
+            <span class="font-serif text-xl md:text-2xl text-white tracking-widest uppercase">Eden 24 Nov</span>
+        </div>
+        
+        <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest text-white/80">
+            <a href="#accueil" class="hover:text-gold transition-colors">Accueil</a>
+            <a href="#chambres" class="hover:text-gold transition-colors">Chambres</a>
+            <a href="#services" class="hover:text-gold transition-colors">Services</a>
+            <a href="#galerie" class="hover:text-gold transition-colors">Galerie</a>
+            <a href="#contact" class="hover:text-gold transition-colors">Contact</a>
+        </div>
+
+        <a href="#reservation" class="bg-gold hover:bg-gold-dark text-dark px-6 py-2 rounded-sm font-semibold transition-all text-sm uppercase">Réserver</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero-gradient h-screen flex items-center justify-center text-center px-4">
+        <div data-aos="fade-up" data-aos-duration="1000">
+            <h2 class="text-gold font-serif italic text-xl md:text-2xl mb-4">Bienvenue à l'Hôtel Eden 24 Novembre</h2>
+            <h1 class="text-4xl md:text-7xl font-serif text-white mb-8 leading-tight text-shadow">Votre confort au cœur <br> de Kinshasa</h1>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#reservation" class="bg-gold text-dark px-8 py-4 text-lg font-semibold hover:bg-white transition-all flex items-center justify-center gap-2">
+                    <i class="fas fa-calendar-alt"></i> Réserver maintenant
+                </a>
+                <a href="#chambres" class="border border-white text-white px-8 py-4 text-lg font-semibold hover:bg-white hover:text-dark transition-all">
+                    Voir les chambres
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Présentation -->
+    <section class="py-24 px-6 md:px-24 grid md:grid-cols-2 gap-16 items-center">
+        <div data-aos="fade-right">
+            <p class="text-gold uppercase tracking-[0.3em] font-bold mb-4">L'Excellence Congolaise</p>
+            <h2 class="text-3xl md:text-5xl font-serif mb-6">Un sanctuaire de luxe et de sérénité</h2>
+            <p class="text-gray-600 leading-relaxed text-lg mb-8">
+                Situé dans le quartier stratégique du 24 Novembre à Kinshasa, l'Hôtel Eden redéfinit l'hospitalité. Que vous soyez en voyage d'affaires ou en quête de détente, notre établissement offre un cadre moderne alliant sécurité maximale et raffinement international. 
+            </p>
+            <div class="grid grid-cols-2 gap-8 border-t border-gray-100 pt-8">
+                <div>
+                    <span class="block text-3xl font-serif text-gold">24/7</span>
+                    <span class="text-sm text-gray-500 uppercase tracking-widest">Sécurité & Réception</span>
+                </div>
+                <div>
+                    <span class="block text-3xl font-serif text-gold">VIP</span>
+                    <span class="text-sm text-gray-500 uppercase tracking-widest">Service personnalisé</span>
+                </div>
+            </div>
+        </div>
+        <div class="relative" data-aos="fade-left">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800" alt="Façade de l'hôtel" class="rounded-lg shadow-2xl relative z-10">
+            <div class="absolute -bottom-6 -right-6 w-full h-full border-2 border-gold rounded-lg -z-0"></div>
+        </div>
+    </section>
+
+    <!-- Chambres -->
+    <section id="chambres" class="py-24 bg-gray-50 px-6 md:px-12">
+        <div class="text-center mb-16" data-aos="fade-up">
+            <h2 class="text-4xl font-serif mb-4">Nos Chambres & Suites</h2>
+            <div class="w-24 h-1 bg-gold mx-auto"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Chambre Simple -->
+            <div class="bg-white group overflow-hidden shadow-lg card-zoom" data-aos="zoom-in" data-aos-delay="100">
+                <div class="h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=800" alt="Chambre Simple" class="w-full h-full object-cover transition-transform duration-500">
+                </div>
+                <div class="p-8">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-2xl font-serif">Chambre Standard</h3>
+                        <span class="text-gold font-bold">120$ / Nuit</span>
+                    </div>
+                    <ul class="text-gray-500 mb-6 space-y-2">
+                        <li><i class="fas fa-wifi text-gold mr-2"></i> Wi-Fi Haut Débit</li>
+                        <li><i class="fas fa-snowflake text-gold mr-2"></i> Climatisation</li>
+                        <li><i class="fas fa-tv text-gold mr-2"></i> TV Satellite</li>
+                    </ul>
+                    <button class="w-full py-3 border border-dark hover:bg-dark hover:text-white transition-all uppercase tracking-widest text-sm">Découvrir</button>
+                </div>
+            </div>
+
+            <!-- Chambre Double -->
+            <div class="bg-white group overflow-hidden shadow-lg card-zoom border-t-4 border-gold" data-aos="zoom-in" data-aos-delay="200">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=800" alt="Chambre Double" class="w-full h-full object-cover transition-transform duration-500">
+                    <span class="absolute top-4 right-4 bg-gold text-dark text-xs font-bold px-3 py-1 uppercase">Populaire</span>
+                </div>
+                <div class="p-8">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-2xl font-serif">Chambre Executive</h3>
+                        <span class="text-gold font-bold">180$ / Nuit</span>
+                    </div>
+                    <ul class="text-gray-500 mb-6 space-y-2">
+                        <li><i class="fas fa-coffee text-gold mr-2"></i> Petit-déjeuner inclus</li>
+                        <li><i class="fas fa-glass-martini text-gold mr-2"></i> Minibar</li>
+                        <li><i class="fas fa-briefcase text-gold mr-2"></i> Espace Bureau</li>
+                    </ul>
+                    <button class="w-full py-3 bg-dark text-white hover:bg-gold transition-all uppercase tracking-widest text-sm">Découvrir</button>
+                </div>
+            </div>
+
+            <!-- Suite -->
+            <div class="bg-white group overflow-hidden shadow-lg card-zoom" data-aos="zoom-in" data-aos-delay="300">
+                <div class="h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=800" alt="Suite Royale" class="w-full h-full object-cover transition-transform duration-500">
+                </div>
+                <div class="p-8">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-2xl font-serif">Suite Royale</h3>
+                        <span class="text-gold font-bold">350$ / Nuit</span>
+                    </div>
+                    <ul class="text-gray-500 mb-6 space-y-2">
+                        <li><i class="fas fa-crown text-gold mr-2"></i> Salon privé</li>
+                        <li><i class="fas fa-bath text-gold mr-2"></i> Jacuzzi</li>
+                        <li><i class="fas fa-shuttle-van text-gold mr-2"></i> Navette VIP</li>
+                    </ul>
+                    <button class="w-full py-3 border border-dark hover:bg-dark hover:text-white transition-all uppercase tracking-widest text-sm">Découvrir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-24 bg-dark text-white px-6 md:px-12">
+        <div class="grid md:grid-cols-4 gap-12">
+            <div class="md:col-span-1" data-aos="fade-up">
+                <h2 class="text-3xl font-serif mb-6 leading-tight">Des services pensés pour votre excellence</h2>
+                <p class="text-gray-400 mb-8">Chaque détail est orchestré pour transformer votre séjour en une expérience mémorable.</p>
+                <div class="w-16 h-1 bg-gold"></div>
+            </div>
+            <div class="md:col-span-3 grid grid-cols-2 md:grid-cols-3 gap-8" data-aos="fade-left">
+                <div class="p-6 border border-white/10 hover:border-gold transition-all text-center">
+                    <i class="fas fa-wifi text-4xl text-gold mb-4"></i>
+                    <h4 class="text-lg uppercase tracking-widest">Wi-Fi Fibre</h4>
+                </div>
+                <div class="p-6 border border-white/10 hover:border-gold transition-all text-center">
+                    <i class="fas fa-utensils text-4xl text-gold mb-4"></i>
+                    <h4 class="text-lg uppercase tracking-widest">Restaurant G.</h4>
+                </div>
+                <div class="p-6 border border-white/10 hover:border-gold transition-all text-center">
+                    <i class="fas fa-dumbbell text-4xl text-gold mb-4"></i>
+                    <h4 class="text-lg uppercase tracking-widest">Gym & Spa</h4>
+                </div>
+                <div class="p-6 border border-white/10 hover:border-gold transition-all text-center">
+                    <i class="fas fa-shuttle-van text-4xl text-gold mb-4"></i>
+                    <h4 class="text-lg uppercase tracking-widest">Navette</h4>
+                </div>
+                <div class="p-6 border border-white/10 hover:border-gold transition-all text-center">
+                    <i class="fas fa-shield-alt text-4xl text-gold mb-4"></i>
+                    <h4 class="text-lg uppercase tracking-widest">Sécurité 24/7</h4>
+                </div>
+                <div class="p-6 border border-white/10 hover:border-gold transition-all text-center">
+                    <i class="fas fa-concierge-bell text-4xl text-gold mb-4"></i>
+                    <h4 class="text-lg uppercase tracking-widest">Room Service</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie -->
+    <section id="galerie" class="py-24 px-4 overflow-hidden">
+        <div class="text-center mb-16" data-aos="fade-up">
+            <h2 class="text-4xl font-serif mb-4">L'Hôtel en images</h2>
+            <p class="text-gray-500 italic">Un aperçu de notre luxe</p>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+            <div class="h-64 overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover hover:scale-110 transition-transform duration-700 cursor-pointer">
+            </div>
+            <div class="h-64 overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                <img src="https://images.unsplash.com/photo-1544124499-58912cbddaad?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover hover:scale-110 transition-transform duration-700 cursor-pointer">
+            </div>
+            <div class="h-64 overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+                <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover hover:scale-110 transition-transform duration-700 cursor-pointer">
+            </div>
+            <div class="h-64 overflow-hidden" data-aos="fade-up" data-aos-delay="400">
+                <img src="/images/Capture d'écran 2026-03-18 104658.png" class="w-full h-full object-cover hover:scale-110 transition-transform duration-700 cursor-pointer">
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-6 text-center" data-aos="fade-up">
+            <i class="fas fa-quote-left text-5xl text-gold/20 mb-8"></i>
+            <div id="testimonial-container" class="relative overflow-hidden h-48">
+                <div class="testimonial active">
+                    <p class="text-xl md:text-2xl font-serif italic mb-8">"Un accueil exceptionnel et une connexion internet très rapide pour mes réunions Zoom. L'Hôtel Eden est désormais ma base à Kinshasa."</p>
+                    <div class="flex flex-col items-center">
+                        <div class="flex text-gold mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <span class="font-bold">Jean-Marc T.</span>
+                        <span class="text-sm text-gray-400">Consultant Business (Bruxelles)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Réservation & Contact -->
+    <section id="reservation" class="py-24 px-6 md:px-24 grid md:grid-cols-2 gap-16">
+        <div data-aos="fade-right">
+            <h2 class="text-4xl font-serif mb-8">Réserver votre séjour</h2>
+            <form id="resForm" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <input type="text" placeholder="Nom complet" class="w-full border-b border-gray-300 py-3 focus:border-gold outline-none transition-all" required>
+                    <input type="email" placeholder="Email" class="w-full border-b border-gray-300 py-3 focus:border-gold outline-none transition-all" required>
+                </div>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="flex flex-col">
+                        <label class="text-xs text-gray-400 uppercase">Arrivée</label>
+                        <input type="date" class="w-full border-b border-gray-300 py-3 focus:border-gold outline-none" required>
+                    </div>
+                    <div class="flex flex-col">
+                        <label class="text-xs text-gray-400 uppercase">Départ</label>
+                        <input type="date" class="w-full border-b border-gray-300 py-3 focus:border-gold outline-none" required>
+                    </div>
+                </div>
+                <select class="w-full border-b border-gray-300 py-3 focus:border-gold outline-none bg-transparent">
+                    <option>Chambre Standard</option>
+                    <option>Chambre Executive</option>
+                    <option>Suite Royale</option>
+                </select>
+                <button type="submit" class="bg-dark text-white w-full py-4 uppercase tracking-[0.2em] font-bold hover:bg-gold transition-all">
+                    Confirmer la réservation
+                </button>
+            </form>
+        </div>
+
+        <div id="contact" data-aos="fade-left">
+            <h2 class="text-4xl font-serif mb-8">Contactez-nous</h2>
+            <div class="space-y-6 mb-8 text-lg">
+                <p class="flex items-center gap-4">
+                    <i class="fas fa-map-marker-alt text-gold"></i>
+                    Avenue du 24 Novembre, Kinshasa, RDC
+                </p>
+                <p class="flex items-center gap-4">
+                    <i class="fas fa-phone-alt text-gold"></i>
+                    +243 81 000 0000
+                </p>
+                <p class="flex items-center gap-4">
+                    <i class="fas fa-envelope text-gold"></i>
+                    contact@hoteleden24.com
+                </p>
+            </div>
+            <!-- Google Maps Placeholder -->
+            <div class="w-full h-64 bg-gray-200 rounded-lg overflow-hidden border-2 border-gold/20">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127357.54589998822!2d15.244347781521943!3d-4.39414598000452!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a6a312012c49cc1%3A0x280e8316279f06a0!2sKinshasa!5e0!3m2!1sfr!2scd!4v1700000000000!5m2!1sfr!2scd" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12 px-6 border-t border-white/10">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <div class="font-serif text-2xl text-gold mb-2 uppercase">Eden 24 Nov</div>
+                <p class="text-gray-500 text-sm">© 2026 Hotel Eden 24 Novembre - Tous droits réservés.</p>
+            </div>
+            <div class="flex gap-6 text-2xl">
+                <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <div class="text-sm text-gray-500">
+                Design by <a href="https://www.davidwawina.site" target="_blank" class="text-gold hover:underline">David Wawina</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/243810000000" class="fixed bottom-6 right-6 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-2xl z-[60] hover:scale-110 transition-transform">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        // Initialize Animations
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', function() {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2');
+                nav.classList.remove('py-4');
+            } else {
+                nav.classList.add('py-4');
+                nav.classList.remove('py-2');
+            }
+        });
+
+        // Simple Form Handler
+        document.getElementById('resForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerHTML;
+            
+            btn.innerHTML = '<i class="fas fa-circle-notch animate-spin"></i> Envoi en cours...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                btn.innerHTML = '<i class="fas fa-check"></i> Demande envoyée !';
+                btn.classList.add('bg-green-600');
+                
+                // Show a success message box
+                const msg = document.createElement('div');
+                msg.className = "fixed top-24 left-1/2 -translate-x-1/2 bg-white text-dark p-6 rounded shadow-2xl border-l-4 border-gold z-[100] animate-bounce";
+                msg.innerHTML = "<strong>Merci !</strong> Nous avons bien reçu votre demande. Notre équipe vous contactera dans les plus brefs délais.";
+                document.body.appendChild(msg);
+
+                setTimeout(() => {
+                    msg.remove();
+                    btn.innerHTML = originalText;
+                    btn.disabled = false;
+                    btn.classList.remove('bg-green-600');
+                    e.target.reset();
+                }, 4000);
+            }, 1500);
+        });
+    </script>
+</body>
+</html>
